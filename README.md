@@ -1,83 +1,69 @@
-# 🚗🔋 Electric Vehicle Sales Analysis & Dashboard
-**🔍 What You’ll Learn:**  
-EV adoption trends → Market gaps → Strategic growth insights
+Electric Vehicle Sales Analysis & Dashboard
+🔍 What You’ll Learn
+EV adoption trends → market gaps → strategic growth insights
 
----
+🚨 Problem Statement
 
-## 🚨 Problem Statement
+India is rapidly transitioning toward electric vehicles (EVs). However, key stakeholders—manufacturers, policymakers, and investors—often lack clear, data-driven insights into sales performance across regions and vehicle segments. Understanding where demand is growing and which categories are driving adoption is essential for making informed strategic and investment decisions.
 
-India is rapidly transitioning to electric vehicles (EVs), but stakeholders—manufacturers, policymakers, and investors—lack clear, data-driven insights into sales performance across segments and regions. Understanding where demand is growing and which categories are leading adoption is key to capitalizing on this shift.
+🛠 What I Did
 
----
+Using real-world EV sales data, I built an end-to-end analytics solution covering data preparation, analysis, and visualization:
 
-## 🛠 What I Did
+Python (Pandas, NumPy): Cleaned, transformed, and prepared raw datasets for analysis
 
-Using real-world EV sales data, I built a comprehensive end-to-end analytics solution:
+SQL: Queried and segmented structured data to uncover key trends
 
-- **Python (Pandas, NumPy):** Cleaned and prepared raw data for analysis  
-- **SQL:** Queried and segmented structured data to uncover key trends  
-- **Excel:** Aggregated and explored data for quick pivots and validation  
-- **Power BI:** Designed an interactive dashboard to visualize:
-  - Vehicle category performance (2W, 3W, 4W, Public Transport)
-  - Regional sales patterns across Indian states
-  - Year-over-year growth trends with seasonal analysis
+Excel: Performed data validation, aggregation, and quick exploratory analysis
 
----
+Power BI: Designed an interactive dashboard to visualize:
 
-## 💼 Business Impact
+Vehicle category performance (2W, 3W, 4W, Public Transport)
 
-- **2-Wheelers lead adoption (~50%)**, indicating mass-market potential in low-cost EVs  
-- **3-Wheelers (~45%)** highlight the demand for urban shared mobility  
-- **4-Wheelers and Public Transport** show untapped potential for future investment  
-- Identified **top-performing states** (UP, Maharashtra, Karnataka, Delhi, Rajasthan)  
-- Revealed **consistent annual growth (2015–2020)** and seasonal demand patterns  
+State-wise EV sales across India
 
-This dashboard helps **investors, government bodies, and EV companies** understand where the market is heading—and how to align resources accordingly.
+Year-over-year growth trends and seasonal patterns
 
----
+💼 Business Impact
 
-![EV Sales Dashboard](https://github.com/muhammed-fazal/Electric-Vehicle-Sales-Analysis/blob/main/Screenshot%202025-07-02%20221524.png)
+2-Wheelers (~50%) dominate adoption, indicating strong mass-market potential for affordable EVs
 
-![EV Sales Dashboard](https://github.com/muhammed-fazal/Electric-Vehicle-Sales-Analysis/blob/main/Screenshot%202025-07-02%20221555.png)
-This repository contains my **Electric Vehicle (EV) Sales Analysis and Dashboard** project, completed as part of my internship at **Unified Mentor**. The goal of this project was to analyze India’s EV sales trends and deliver actionable insights using **Python**, **SQL**, **Excel**, and **Power BI**.
+3-Wheelers (~45%) highlight growing demand for urban and shared mobility solutions
 
----
+4-Wheelers and Public Transport show relatively low penetration, signaling future investment opportunities
 
-## 📊 Project Overview
+Identified top EV-adopting states: Uttar Pradesh, Maharashtra, Karnataka, Delhi, and Rajasthan
 
-- Analyzed EV sales data covering **vehicle categories, types, states, and time periods (2015–2020)**.
-- Identified key trends, top-performing regions, and growth opportunities.
-- Designed an **interactive Power BI dashboard** to visualize sales performance, category contribution, and regional breakdowns.
+Observed consistent annual growth (2015–2020) along with clear seasonal demand patterns
 
----
+This dashboard enables EV companies, investors, and government bodies to understand market direction and align strategies accordingly.
 
-## ✅ Key Insights
+📊 EV Sales Dashboard – Project Overview
 
-- **2-Wheelers** lead the market with ~50% share (~1.8M units).
-- **3-Wheelers** contribute ~45% of total sales, reflecting the dominance of shared mobility solutions.
-- **4-Wheelers** and public transport vehicles remain under-penetrated, offering future growth opportunities.
-- Top states for EV adoption: **Uttar Pradesh, Maharashtra, Karnataka, Delhi, and Rajasthan**.
-- Consistent year-over-year growth, with clear seasonal peaks.
+This repository contains my Electric Vehicle (EV) Sales Analysis and Dashboard project, completed as part of my internship at Unified Mentor. The objective was to analyze EV sales trends in India and deliver actionable insights using Python, SQL, Excel, and Power BI.
 
----
+✅ Key Insights
 
-## 🛠️ Tools & Technologies
+2-Wheelers lead the market with ~50% share (~1.8M units)
 
-- **Python:** Data cleaning, preprocessing, and exploratory data analysis
-- **SQL:** Querying structured data to extract key insights
-- **Excel:** Initial data validation, pivot tables, and intermediate analysis
-- **Power BI:** Building the final interactive dashboard
+3-Wheelers account for ~45% of total sales, reflecting the dominance of shared mobility
 
----
+4-Wheelers and public transport vehicles remain under-penetrated, offering long-term growth potential
 
-## 📌 Key Takeaways
+Top states for EV adoption: Uttar Pradesh, Maharashtra, Karnataka, Delhi, and Rajasthan
 
-This project gave me practical exposure to combining multiple tools for end-to-end data analysis — from raw data processing in **Python & SQL** to final visualization in **Power BI**.
+Steady year-over-year growth with identifiable seasonal peaks
 
----
+🛠️ Tools & Technologies
 
-## 📬 Connect
+Python: Data cleaning, preprocessing, and exploratory data analysis
 
-I’m always open to feedback and collaboration!  
-Feel free to ⭐️ star this repo, raise an issue, or connect with me on [LinkedIn](https://www.linkedin.com/in/muhammed-fazal-/).
+SQL: Extracting insights from structured datasets
 
+Excel: Data validation, pivot tables, and intermediate analysis
+
+Power BI: Building an interactive and insight-driven dashboard
+
+📌 Key Takeaways
+
+This project provided hands-on experience in executing an end-to-end data analytics workflow—starting from raw data processing in Python and SQL to delivering business-ready insights through Power BI dashboards.
